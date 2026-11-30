@@ -1,16 +1,9 @@
 name: Deploy API
 
-# Mirrors how Railway behaved: only the production branch goes live.
+# The project is shut down and the API is no longer served, so the automatic
+# push trigger is removed: a push to production must not bring it back up.
+# Restore the `push:` block below to re-enable deploys.
 on:
-  push:
-    branches: [production]
-    paths:
-      - 'apps/api/**'
-      - 'package.json'
-      - 'pnpm-lock.yaml'
-      - 'pnpm-workspace.yaml'
-      - 'deploy/**'
-      - '.github/workflows/deploy-api.yml'
   workflow_dispatch:
 
 # One deploy at a time. Queue rather than cancel: a half-finished blue/green

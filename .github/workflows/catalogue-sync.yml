@@ -8,9 +8,10 @@ name: Sync cache catalogues
 # Pushing to production is what triggers deploy-api.yml, so a run that finds
 # changes ends with the API restarting on the new data.
 
+# The weekly schedule is removed while the project is shut down: it commits to
+# production, which used to trigger a deploy, and there is nothing to keep in
+# sync. Restore the `schedule:` block below to re-enable it.
 on:
-  schedule:
-    - cron: "0 8 * * 1" # Mondays 08:00 UTC
   workflow_dispatch:
     inputs:
       cache:

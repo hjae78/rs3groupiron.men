@@ -1,34 +1,19 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
-  "build": {
-    "env": {
-      "VITE_API_ORIGIN": "https://api.rs3groupiron.men"
-    }
-  },
   "ignoreCommand": "if [ \"${VERCEL_ENV:-production}\" = \"production\" ]; then exit 1; else exit 0; fi",
-  "rewrites": [
-    {
-      "source": "/api/:path*",
-      "destination": "https://api.rs3groupiron.men/api/:path*"
-    },
-    { "source": "/((?!api/|_vercel/|assets/).*)", "destination": "/index.html" }
-  ],
+  "rewrites": [{ "source": "/((?!_vercel/|assets/).*)", "destination": "/index.html" }],
   "headers": [
     {
       "source": "/assets/(.*)",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
     },
     {
-      "source": "/(group|demo)(/.*)?",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
-    },
-    {
       "source": "/(.*)",
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://raw.githubusercontent.com https://runeapps.org https://chisel.weirdgloop.org https://cdn.discordapp.com https://cdn.rs3groupiron.men; connect-src 'self' https://api.rs3groupiron.men https://raw.githubusercontent.com https://runeapps.org https://sheets.googleapis.com; frame-src https://www.youtube-nocookie.com; form-action 'self'; upgrade-insecure-requests"
+          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'none'; upgrade-insecure-requests"
         },
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
         { "key": "X-Content-Type-Options", "value": "nosniff" },
