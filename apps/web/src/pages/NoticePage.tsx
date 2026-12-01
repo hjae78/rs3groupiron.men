@@ -119,8 +119,8 @@ export function NoticePage() {
           </p>
           <Shot
             src="/notice/convo1.png"
-            alt="Discord message from Mark to Mod Light dated 20 October 2026 admitting his history, asking whether everyone else in those servers is treated the same way, and noting that a member of their team has been saying untrue things about him. Mod Light replies on 21 October that she is swamped and will respond before the end of the week."
-            caption="20–21 October 2026. I admit it, ask how the rule is being applied to everyone else in those servers, and note that a member of their own team has been saying untrue things about me. The reply: swamped, will get to it."
+            alt="Discord message from Mark to Mod Light dated 20 October 2026 admitting his history and asking whether everyone else in those servers is treated the same way. Mod Light replies on 21 October that she is swamped and will respond before the end of the week."
+            caption="20–21 October 2026. I admit it and ask how the rule is being applied to everyone else in those servers. The reply: swamped, will get to it."
           />
           <p>
             And here is the thing I want noted, because it matters for everything that follows. I
@@ -201,8 +201,8 @@ export function NoticePage() {
           </p>
           <Shot
             src="/notice/handover.png"
-            alt="Discord messages dated 28 October 2026. Mod Light at 11:34: 'Yes, your plugin can be handed to someone else and we will treat it with the same merit as other plugins'. Mark asks whether he can still be involved on the development side. Mod Light replies that his actions breach the EULA so she would not recommend it, noting enforcement would probably have difficulty detecting it. Mark then asks whether anything can be done about Josh, and Mod Light replies at 11:40 inviting him to send evidence to her or anyone else on the mod team."
-            caption="28 October 2026, 11:34 AM. The explicit yes — “we will treat it with the same merit as other plugins” — and, five minutes later, me asking again whether anything can be done about Josh."
+            alt="Discord messages dated 28 October 2026. Mod Light at 11:34: 'Yes, your plugin can be handed to someone else and we will treat it with the same merit as other plugins'. Mark asks whether he can still be involved on the development side. Mod Light replies that his actions breach the EULA so she would not recommend it, noting enforcement would probably have difficulty detecting it."
+            caption="28 October 2026, 11:34 AM. The explicit yes — “we will treat it with the same merit as other plugins”."
           />
           <p className="notice-pull">
             Everything I did over the following three weeks, I did because of that message. It was
@@ -540,16 +540,14 @@ export function NoticePage() {
         </section>
 
         <section className="notice-section notice-section-opinion">
-          <h2>7. The part I cannot un-notice</h2>
+          <h2>7. The question nobody answered</h2>
           <p className="notice-flag">
-            Everything above this line has a screenshot under it. What follows does not.{' '}
-            <strong>I am not accusing anybody of conspiring against me</strong>, and I do not think
-            that is what happened. But there is a run of coincidences here that I have not been able
-            to stop noticing, and since I have been asked about it repeatedly I would rather set it
-            out plainly than hint at it. Weigh it however you like.
+            Everything above this line has a screenshot under it. What follows does not — it is my
+            own reasoning about one loose end.{' '}
+            <strong>I am not accusing anybody of anything here.</strong> Weigh it however you like.
           </p>
           <p>
-            Start with the obvious. I had been sitting forgotten in that server for years. I do not
+            I had been sitting forgotten in that server for years. I do not
             advertise it, I do not post in it, and I had removed everything else connected to that
             part of my past before I started this project.
           </p>
@@ -569,175 +567,6 @@ export function NoticePage() {
             people doing the pointing from inside the same room, is not really a rule. It is a
             decision about a person, wearing a rule as a costume.
           </p>
-          <p>
-            Now the part that felt personal to me, in the order it actually happened.
-          </p>
-          <p>
-            The first time Josh — TheJoshJ, a plugin council member — ever spoke to me was{' '}
-            <strong>13 October 2026</strong>, six days before the plugin portal went live. He opened
-            an issue on <span className="notice-nolink">rspluginpulse.com</span>, my plugin
-            statistics site: a free public tracker of plugin install numbers that I built and gave
-            away for nothing.
-          </p>
-          <blockquote className="notice-quote">
-            Plugin dependencies deserve to be heard as well. How dare you silence their voices and
-            prevent them from showing up?
-          </blockquote>
-          <p>
-            That is not a bug report. It is a jab at a free thing I made, from somebody on the
-            plugin council, and it is the entirety of our relationship up to that point.
-          </p>
-          <Shot
-            src="/notice/pulse.png"
-            alt="GitHub issue 'Dependency plugins are hidden. #1' opened by TheJoshJ on Oct 13 2026, reading 'Plugin dependencies deserve to be heard as well. How dare you silence their voices and prevent them from showing up?', with a link to the relevant page on rspluginpulse.com, followed by Mark7625's reply on Oct 15."
-            caption="13 October 2026, on my own statistics site's repository — six days before the plugin portal opened, and the first contact I ever had with him."
-          />
-          <p>Here is how I answered it, two days later.</p>
-          <Shot
-            src="/notice/ghissue2.png"
-            alt="Mark7625 replying on the GitHub issue explaining that dependency plugins inflate install numbers, that he was tracking the data either way, and confirming they are showing now."
-            caption="15 October 2026. I explained the reasoning, made the change, apologised, and closed it."
-          />
-          <p>
-            I fixed the thing and said sorry. I would like that on the record, because of what came
-            next.
-          </p>
-          <p>
-            A few days after that, he was in the Twitch chat of{' '}
-            <strong>TheRSGuy</strong> — a popular RuneScape content creator Josh develops for —
-            telling people I had stolen source code from other plugins and reverse-engineered them.
-          </p>
-          <Shot
-            src="/notice/stream.png"
-            alt="Twitch chat messages from user imjoshj_ claiming the person who made the website stole all of the source code from plugins and reverse-engineered them."
-            caption="TheRSGuy's Twitch chat, days after the GitHub issue. “Also the guy who made that website steal all of the source code from plugins and reverse-engineered them to make his” — corrected a few minutes later to “stole*”."
-          />
-          <p>
-            This is not a difficult claim to check, which is exactly what makes it remarkable that
-            it was made at all. The plugins are public. My site and my plugin were open source. The
-            language is not compiled — when you download it, you are already reading the source.
-            There is nothing to reverse-engineer and nothing to steal, because all of it was
-            published, by its authors, deliberately, for anyone to read. The accusation is not
-            merely false; it is not even a coherent thing to accuse someone of.
-          </p>
-          <p>
-            And it did not land as one viewer&rsquo;s opinion in a chat box. It came from somebody
-            who sits on the plugin council and develops for the streamer whose chat he said it in.
-            When a person with that standing tells a big audience you steal code, it stops being an
-            opinion and becomes the thing people half-remember about you.
-          </p>
-          <p>I asked him to show the proof. He blocked me and stopped replying.</p>
-          <p>
-            And then I did nothing about it. I want to be clear about that, because it is not a
-            detail that flatters my case and I am not going to tidy it away: I did not report him.
-            Not to a moderator, not to Jagex, not to anybody. I sat on the screenshots and said
-            nothing, for weeks, because he is on the team and I could not see a version of
-            complaining that did not turn into drama. So I let it go.
-          </p>
-          <p>
-            It only ever came up at all because I was already banned and already talking to Mod
-            Light. I mentioned it twice, and both times are on this page. In my very first message
-            on 20 October:
-          </p>
-          <blockquote className="notice-quote">
-            I&rsquo;ve also got screenshots of JoshJ saying things about me that simply aren&rsquo;t
-            true, and despite him being part of your team, I&rsquo;ve not made a big fuss about it.
-            I don&rsquo;t really see the point in causing drama over it, and that&rsquo;s the last
-            thing I want.
-          </blockquote>
-          <p>
-            And again on 28 October, in the same conversation where I was given permission to hand
-            the plugin over — the message immediately after it, in the same screenshot above:
-          </p>
-          <blockquote className="notice-quote">
-            can anything be done about Josh, as if i make it to new owner i don&rsquo;t want him to
-            carry on slandering the plugin anymore then he has for the new person, for no reason tbh
-            even tho he was doing it before i even met him
-          </blockquote>
-          <p>
-            Note what I was asking for. Not a punishment. Not an apology. Not even for him to take
-            it back. I was asking whether the person taking my project over could be spared it.
-          </p>
-          <p>
-            And in fairness, that one did get an answer, one minute later:
-          </p>
-          <blockquote className="notice-quote">
-            If you have any separate concerns, please send evidence to me or anyone else on the mod
-            team and we can review!
-          </blockquote>
-          <p>
-            So I sent it. Twelve minutes later, at 11:52 that same morning, I sent the screenshots
-            and wrote this:
-          </p>
-          <blockquote className="notice-quote">
-            I have also attached a screenshot of what he has been saying about the group site, on
-            thersguy streams and other streams and in discord that just aint true, and tbh does even
-            make sense, just straight up slandering me, he has also carried on saying this since in
-            discords and streams. You can see how it feels targeted tbh. I did send him a nice
-            message asking him to explain himself for some context to clear it up just to be
-            blocked, I can get more proof if needed, I don&rsquo;t want to cause drama but it does
-            feel targeted and other people has been sending these messages asking what he has
-            against me
-          </blockquote>
-          <p className="notice-pull">
-            Three screenshots, attached, within twelve minutes of being asked for them. I never
-            received a reply to that message. Not that day, not in the five weeks since.
-          </p>
-          <p>
-            The next thing I heard from her, four hours later, was an answer to a different question
-            I had asked in between. The Josh evidence was never mentioned again by anybody.
-          </p>
-          <p className="notice-pull">
-            I stayed quiet about a member of their team publicly calling me a thief, for weeks,
-            specifically so as not to cause trouble for anybody. When I was finally invited to put
-            it in writing, I did so inside a quarter of an hour, and nothing happened at all.
-          </p>
-          <p>Now put the dates in order:</p>
-          <ul className="notice-list">
-            <li>
-              <strong>13 October 2026</strong> — Josh opens that issue on my statistics site. First
-              contact.
-            </li>
-            <li>
-              <strong>15 October 2026</strong> — I make the change he asked for and apologise.
-            </li>
-            <li>
-              <strong>A few days later</strong> — he is in TheRSGuy&rsquo;s Twitch chat saying I
-              steal source code.
-            </li>
-            <li>
-              <strong>19 October 2026</strong> — the plugin portal goes live. (&ldquo;Plugin support
-              was released on 19 October 2026&rdquo;, per the RuneScape Wiki.)
-            </li>
-            <li>
-              <strong>20 October 2026</strong> — I have already been reported and banned, and send
-              my first message to Mod Light.
-            </li>
-          </ul>
-          <p>
-            Now the part I keep coming back to. At that point my statistics site was live — it was
-            public, anyone could use it, and it is what he had gone after. The{' '}
-            <strong>Group Ironman plugin was not public</strong>. It had not been released, it was
-            not on the hub, and nobody outside a small Discord had ever seen it.
-          </p>
-          <p className="notice-pull">
-            And yet by the time he was in stream chats talking about me, he was talking about that
-            plugin too — a plugin nobody could download, look at, or form an opinion about.
-          </p>
-          <p>
-            So whatever he decided about me, he did not decide it by using the Group Ironman plugin,
-            because there was nothing to use. It began with a free download counter I built and gave
-            away, and it had already moved on to a project that did not exist publicly yet.
-          </p>
-          <p>
-            All of this starts <em>before</em> the portal exists and before the plugin exists. That
-            is what I was trying to say to Mod Light on 28 October, and I will let my own words from
-            the time stand:
-          </p>
-          <blockquote className="notice-quote">
-            he has been out to get me from even before the discord channel based on issues on my
-            repos and then the messages i been sent, its not a good look for you or his team
-          </blockquote>
         </section>
 
         <section className="notice-section">
@@ -747,11 +576,7 @@ export function NoticePage() {
             this is worth nothing if it overstates itself.
           </p>
           <ul className="notice-list">
-            <li>I cannot prove who reported me, or that Josh did.</li>
-            <li>
-              I cannot prove the moderation decisions were influenced by him rather than reached
-              independently.
-            </li>
+            <li>I cannot prove who reported me.</li>
             <li>
               I cannot prove I was treated differently from others in the same position, because I
               was never told how — or whether — anyone else was dealt with. What I can tell you is
@@ -763,19 +588,8 @@ export function NoticePage() {
               which I am choosing not to evidence.
             </li>
             <li>
-              I cannot prove Josh had anything to do with the report that got me banned, and I am
-              not asserting he did. But I am suspicious of it, and I would rather say that honestly
-              than pretend to a neutrality I do not feel. Three things sit behind it: his position
-              on the plugin council; the way he chose to make first contact with me, a jab at my
-              free statistics site rather than a bug report, before the portal had even opened; and
-              then telling a stream chat that I steal code, which is both false and checkably false.
-              Any one of those alone is nothing. I find the three of them together hard to read as
-              nothing.{' '}
-              <strong>That is a suspicion and not a finding, and I am leaving it as one.</strong>
-            </li>
-            <li>
-              I cannot prove any of this is connected to the ban at all. The timing is mine to find
-              striking and yours to dismiss.
+              I cannot prove the timing of any of it means anything. It is mine to find striking and
+              yours to dismiss.
             </li>
           </ul>
           <p>
